@@ -1,0 +1,3 @@
+/apps/android/gradlew text eol=lf
+/apps/android/gradlew.bat text eol=crlf
+/licenses/** -text -whitespace linguist-vendored

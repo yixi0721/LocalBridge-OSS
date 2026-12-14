@@ -1,0 +1,30 @@
+name: 问题反馈
+description: 安装、配对、文件传输、后台运行或其他异常
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请用示例文件和虚构内容复现。不要上传验证码、短信、二维码、设备标识或完整日志。
+        可能涉及数据泄露或越权的问题请[私下报告](https://github.com/yixi0721/LocalBridge-OSS/security/advisories/new)。
+  - type: textarea
+    id: environment
+    attributes:
+      label: 使用环境
+      description: 请写明相关系统和客户端版本。连接问题请说明是同一 Wi-Fi、手机热点还是其他网络。
+      placeholder: Windows 11 x64 / LocalBridge 1.0.2，Android 15 / LocalBridge 1.0.1，同一 Wi-Fi
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何复现
+      description: 从哪一端开始，依次点了哪些按钮？问题每次都出现吗？
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果和实际表现
+      description: 如有错误提示，请先去掉个人信息。
+    validations:
+      required: true

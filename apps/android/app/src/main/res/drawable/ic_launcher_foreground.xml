@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="51"
+    android:viewportHeight="51">
+    <!-- Center the 34×34 BrandMark from Windows MainWindow.xaml with 18dp of overscan per side. -->
+    <group android:translateX="8.5" android:translateY="8.5">
+        <path
+            android:pathData="M 7,21 C 10.5,21 10.5,13 14,13 M 13.5,21 C 17,21 17,13 20.5,13 M 20,21 C 23.5,21 23.5,13 27,13"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeWidth="2.4" />
+    </group>
+</vector>

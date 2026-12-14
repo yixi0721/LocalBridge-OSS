@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../apps/windows/Connection/*.cs" Link="Connection/%(Filename)%(Extension)" />
+    <Compile Include="../../apps/windows/Verification/*.cs" Link="Verification/%(Filename)%(Extension)" />
+    <Compile Include="../../apps/windows/WindowsActivation.cs" Link="WindowsActivation.cs" />
+    <Compile Include="../../apps/windows/WindowsClipboard.cs" Link="WindowsClipboard.cs" />
+    <Compile Include="../../apps/windows/WindowsPlatform.cs" Link="WindowsPlatform.cs" />
+  </ItemGroup>
+</Project>

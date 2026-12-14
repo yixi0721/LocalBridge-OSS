@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalBridge</string>
+    <string name="background_online">保持后台在线</string>
+    <string name="background_online_waiting">等待设备连接</string>
+    <string name="background_online_connected">已连接到「%1$s」</string>
+    <string name="background_online_stop">停止后台运行</string>
+</resources>

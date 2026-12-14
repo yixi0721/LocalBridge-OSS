@@ -1,0 +1,17 @@
+name: 功能建议
+description: 介绍你的使用场景和希望改进的操作
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你想完成什么
+      description: 说明你在手机或电脑上遇到的具体困难，请勿提供个人数据。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 希望怎样操作
+      description: 可以描述理想步骤，或说明现在的替代方法。
+    validations:
+      required: true
