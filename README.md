@@ -6,9 +6,9 @@
 
 **[下载 Windows 版](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-1.0.2-windows-x64-setup.exe)**　·　**[下载 Android 版](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-1.0.1-android.apk)**　·　[双端打包下载](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-Windows-1.0.2-Android-1.0.1.zip)　·　[版本说明](https://github.com/yixi0721/LocalBridge-OSS/releases/tag/v1.0.2)
 
-https://github.com/user-attachments/assets/bab08483-3aee-4d0a-8638-1d4c1d2b2665
+https://github.com/user-attachments/assets/33686666-5829-4c01-91bb-732e181156e8
 
-<sub>横版演示 · 33 秒 · 片中使用模拟通知演示验证码复制。</sub>
+<sub>配乐 · Vaundy《東京フラッシュ》　｜　片中使用模拟通知演示验证码复制。</sub>
 
 <details>
 <summary>查看 Windows 和 Android 界面截图</summary>
