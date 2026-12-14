@@ -6,12 +6,19 @@
 
 **[下载 Windows 版](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-1.0.2-windows-x64-setup.exe)**　·　**[下载 Android 版](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-1.0.1-android.apk)**　·　[双端打包下载](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-Windows-1.0.2-Android-1.0.1.zip)　·　[版本说明](https://github.com/yixi0721/LocalBridge-OSS/releases/tag/v1.0.2)
 
-[下载横版宣传片](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-showcase-4K.mp4)　4K · 60 帧/秒 · 33 秒 · 79.6 MiB。片中使用模拟通知演示验证码复制。
+https://github.com/user-attachments/assets/bab08483-3aee-4d0a-8638-1d4c1d2b2665
+
+<sub>横版演示 · 33 秒 · 片中使用模拟通知演示验证码复制。</sub>
+
+<details>
+<summary>查看 Windows 和 Android 界面截图</summary>
 
 <p align="center">
   <img src="docs/images/windows.png" width="73%" alt="Windows 首页，选择已配对的手机，发送文件、文件夹或文本">
   <img src="docs/images/android.png" width="21.7%" alt="Android 首页，选择电脑并查看最近的文件夹、链接和照片">
 </p>
+
+</details>
 
 ## 安装
 
