@@ -1,6 +1,8 @@
 # LocalBridge
 
-在 Windows 电脑和 Android 手机之间直接传原图、文件夹、文本和链接。两台设备连上同一个局域网，配对后即可互传，无需注册账号，文件不经过云端。
+**手机短信验证码直传电脑，桌面悬浮球一键复制。** [开启并授权](docs/guide.md#验证码快捷复制)后，Android 手机从新收到的短信通知中识别验证码，通过局域网只发给你指定的在线 Windows 电脑。
+
+两端还可以互传原图、文件夹、文本和链接。无需注册账号，传输不经过云端。
 
 **[下载 Windows 版](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-1.0.2-windows-x64-setup.exe)**　·　**[下载 Android 版](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-1.0.1-android.apk)**　·　[双端打包下载](https://github.com/yixi0721/LocalBridge-OSS/releases/download/v1.0.2/LocalBridge-Windows-1.0.2-Android-1.0.1.zip)　·　[版本说明](https://github.com/yixi0721/LocalBridge-OSS/releases/tag/v1.0.2)
 
@@ -26,10 +28,10 @@ v1.0.2 更新了 Windows 客户端，两端版本号不同是正常的。Windows
 
 ## 日常使用
 
+- **验证码一键复制**　在电脑的「设备」页选中手机，开启「验证码快捷复制」。在手机上将这台电脑设为「验证码接收电脑」。能否识别取决于 Android 系统和默认短信应用。[查看设置步骤与限制](docs/guide.md#验证码快捷复制)
 - **文件夹和大文件**　保留目录层级，可暂停、继续，网络恢复后支持断点续传。照片和普通文件的保存位置可分别设置。
 - **文本和链接**　在手机的系统分享菜单中选择 LocalBridge，或在电脑上点「发送文本」。用完可清空本机传输记录，已保存的文件会保留。
 - **桌面悬浮球**　在 Windows「设置 → 桌面悬浮球」开启。拖入文件即可发送，单击小球可收起或恢复主窗口。
-- **验证码快捷复制**　仅在你指定接收电脑并授权后使用。能否识别取决于 Android 系统和默认短信应用。[了解权限与限制](docs/guide.md#验证码快捷复制)
 
 遇到问题可先看[找不到设备](docs/guide.md#找不到设备)、[锁屏后掉线](docs/guide.md#锁屏后掉线)或[查找接收文件](docs/guide.md#查找接收文件)。仍无法解决时，请[提交问题](https://github.com/yixi0721/LocalBridge-OSS/issues/new/choose)，不要附上配对二维码、验证码或私人文件。
 
