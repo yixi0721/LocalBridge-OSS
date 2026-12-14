@@ -1,12 +1,14 @@
 #define AppName "LocalBridge"
 #define AppExe "LocalBridge.Windows.exe"
+#define CopyrightNotice "Copyright (c) 2026 yixi0721 and LocalBridge contributors"
 
 [Setup]
 AppId={{0F28F93E-BB35-430E-94F9-7F4F4CE46EB2}
 AppName={#AppName}
 AppVersion={#AppVersion}
-AppCopyright=Copyright (c) 2026 yixi0721 and LocalBridge contributors
+AppCopyright={#CopyrightNotice}
 VersionInfoVersion={#AppVersion}
+VersionInfoCopyright={#CopyrightNotice}
 DefaultDirName={localappdata}\Programs\{#AppName}
 DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
